@@ -1,0 +1,15 @@
+/* Border Radius Variables */
+:root {
+  /* Base radius unit */
+  --radius-base: 4px;
+
+  /* Radius scale */
+  --radius-none: 0;
+  --radius-sm: calc(var(--radius-base) * 0.5); /* 2px */
+  --radius-md: var(--radius-base); /* 4px */
+  --radius-lg: calc(var(--radius-base) * 2); /* 8px */
+  --radius-xl: calc(var(--radius-base) * 3); /* 12px */
+  --radius-2xl: calc(var(--radius-base) * 4); /* 16px */
+  --radius-3xl: calc(var(--radius-base) * 6); /* 24px */
+  --radius-full: 9999px; /* Fully rounded */
+}

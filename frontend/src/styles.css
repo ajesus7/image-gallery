@@ -1,0 +1,12 @@
+/* Import global styling files */
+@import "./styling/global-reset.css";
+@import "./styling/variables.css";
+
+html {
+  font-family: var(--font-family-primary);
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text-primary);
+}
