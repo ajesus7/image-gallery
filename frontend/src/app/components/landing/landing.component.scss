@@ -1,15 +1,46 @@
 @import "../../../styling/variables.css";
 
-.landing-container {
+.main-container {
   width: 100%;
   min-height: 100vh;
   background: var(--color-bg-secondary);
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  flex-direction: row;
   justify-content: center;
-  padding: var(--spacing-2xl);
+  padding-left: var(--spacing-4xl);
+  padding-right: var(--spacing-4xl);
   box-sizing: border-box;
+  gap: var(--spacing-2xl);
+  margin-top: var(--spacing-4xl);
+
+  @media (max-width: 1200px) {
+    padding-left: var(--spacing-2xl);
+    padding-right: var(--spacing-2xl);
+    gap: var(--spacing-lg);
+  }
+}
+
+.hero-content-container {
+  border: 1px solid var(--color-black);
+  width: 660px;
+  height: 75vh;
+  flex-shrink: 0;
+
+  @media (max-width: 1200px) {
+    width: 550px;
+  }
+}
+
+.hero-image-container {
+  border: 1px solid var(--color-black);
+  width: 420px;
+  height: 75vh;
+  flex-shrink: 0;
+  background: var(--color-gray-100);
+
+  @media (max-width: 1200px) {
+    width: 350px;
+  }
 }
 
 .title {
@@ -25,4 +56,23 @@
   color: var(--color-text-secondary);
   text-align: center;
   margin-bottom: var(--spacing-xl);
+}
+
+// Tablet breakpoint, hero image falls below text
+@media (max-width: 1050px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-image-container {
+    width: 550px;
+  }
+}
+
+// Mobile breakpoint, nav items fall into column
+@media (max-width: 650px) {
+  .hero-content-container,
+  .hero-image-container {
+    width: 450px;
+  }
 }
